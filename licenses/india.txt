@@ -1,0 +1,16 @@
+Gaddha · India arena index
+
+The original illustrated game map uses simplified state polygons from
+Survey of India, via ramSeraph / indian_admin_boundaries and DataMeet.
+Release: https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states
+File: SOI_States.geojsonl.7z, listed under CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Original source: https://onlinemaps.surveyofindia.gov.in/Digital_Product_Show.aspx
+Archive SHA-256: 210bbb0d95d7e1b2a7ecd358d855c184521ef8f3cb2cdc566420b6384060f5ce
+
+The SVG uses WGS84 data projected at 14 units per degree longitude and
+15 per degree latitude. State rings were simplified at 0.082 degrees
+(0.028 for Goa), rounded, and small islands omitted or exaggerated.
+The pin locations are illustrative interior points. Old Street is fictional.
+This game locator is not for navigation, claims about boundaries or
+administrative use. No endorsement by any government is implied.
